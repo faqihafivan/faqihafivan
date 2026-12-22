@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faqih Afivan Birayudha | Full-Stack Web Engineer</title>
+    <meta name="description" content="Portofolio resmi Faqih Afivan Birayudha, S.Kom — Full-Stack Web Engineer spesialis Modern Laravel (11/12), React 19, TypeScript, dan PostgreSQL / Supabase. Siap kerja remote (UTC+8).">
+    <meta name="keywords" content="Faqih Afivan Birayudha, Full-Stack Web Engineer, Laravel Developer, React TypeScript, Remote Software Engineer Indonesia">
+    <meta name="author" content="Faqih Afivan Birayudha">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Faqih Afivan Birayudha — Full-Stack Web Engineer">
+    <meta property="og:description" content="Membangun sistem web produksi Modern Laravel & React / TypeScript yang rapi, aman, dan berdampak nyata.">
+    <meta property="og:image" content="assets/images/profile.jpeg">
+
+    <!-- Google Fonts: Plus Jakarta Sans + Caveat (Handwritten Accent) + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Loncat ke konten utama</a>
+
+    <!-- ============================================================
+         NAVIGATION BAR
+         ============================================================ -->
+    <header class="navbar-wrapper" id="navbar">
+        <nav class="navbar container" aria-label="Navigasi utama">
+            <a href="#home" class="brand">
+                <span class="brand-mark" aria-hidden="true">FA</span>
+                <span class="brand-text">
+                    <strong>Faqih Afivan Birayudha</strong>
+                    <small>Full-Stack Engineer</small>
+                </span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions-mobile">
+                    <a href="CV_Final/Master_Resume_Faqih_Afivan_EN.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+                        Download CV <i class="fa-solid fa-download"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ganti tema terang atau gelap" title="Ganti Tema">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <a href="CV_Final/Master_Resume_Faqih_Afivan_EN.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm hide-mobile">
+                    Download CV <i class="fa-solid fa-download"></i>
+                </a>
+                <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- ============================================================
+             1. HERO SECTION — Editorial Red Accent + Subtle Motion
+             ============================================================ -->
+        <section class="hero-section" id="home">
+            <div class="hero-dots" aria-hidden="true"></div>
+
+            <div class="container hero-grid">
+                <!-- Left Copy -->
+                <div class="hero-content">
+                    <span class="hero-kicker hero-anim" style="--d: 0ms;">HELLO, I&rsquo;M</span>
+
+                    <h1 class="hero-title hero-anim" style="--d: 80ms;">
+                        Faqih Afivan<br><span class="accent-red">Birayudha</span>
+                    </h1>
+
+                    <p class="hero-role hero-anim" style="--d: 160ms;">Full-Stack Web Engineer</p>
+
+                    <p class="hero-desc hero-anim" style="--d: 240ms;">
+                        Spesialis <strong>Modern Laravel (11/12)</strong>, <strong>React 19</strong>, dan <strong>TypeScript</strong> yang mengubah proses manual menjadi sistem web produksi rapi, cepat, dan teruji. Terbiasa bekerja <strong>remote / WFH (UTC+8)</strong>.
+                    </p>
+
+                    <div class="hero-cta hero-anim" style="--d: 320ms;">
+                        <a href="#portfolio" class="btn btn-primary btn-pill">
+                            View My Work <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline-dark btn-pill">
+                            Hire Me <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials hero-anim" style="--d: 400ms;">
+                        <a href="https://linkedin.com/in/faqihafivan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/faqihafivan" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://wa.me/6282223334209" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="mailto:Faqihunw@gmail.com" aria-label="Email" title="Email">
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Portrait + Bold Geometric Red Shape -->
+                <div class="hero-visual" id="hero-parallax">
+                    <div class="hero-stage">
+                        <div class="hero-shape-back" data-depth="0.03" aria-hidden="true"></div>
+                        <div class="hero-shape-red" data-depth="0.055" aria-hidden="true"></div>
+
+                        <div class="hero-portrait-wrap" data-depth="0.02">
+                            <img
+                                src="assets/images/profile.jpeg"
+                                alt="Foto Faqih Afivan Birayudha"
+                                class="hero-portrait"
+                                width="460"
+                                height="520"
+                                decoding="async"
+                            >
+                        </div>
+
+                        <!-- Handwritten Script Annotation -->
+                        <div class="hero-script" data-depth="0.06" aria-hidden="true">
+                            <span class="script-lines">Building<br>Better<br>Systems</span>
+                            <svg class="script-underline" viewBox="0 0 120 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M2 10C34 4 82 3 118 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <!-- Subtle Status Pill -->
+                        <div class="hero-status-float" data-depth="0.045">
+                            <span class="pulse-dot" aria-hidden="true"></span>
+                            <span>Open for Remote &middot; UTC+8</span>
+                        </div>
+                    </div>
+
+                    <a href="#skills" class="scroll-cue" aria-label="Scroll ke bagian keahlian">
+                        <span>Scroll Down</span>
+                        <span class="scroll-line" aria-hidden="true"></span>
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             2. MY SKILLS STRIP (Matching Reference)
+             ============================================================ -->
+        <section class="section skills-strip-section" id="skills">
+            <div class="container skills-strip-grid">
+                <div class="skills-intro reveal">
+                    <span class="eyebrow">MY SKILLS</span>
+                    <h2 class="section-heading">Engineering Stack That Ships Real Apps</h2>
+                    <p class="section-copy">
+                        Fokus pada teknologi modern yang stabil, modular, dan mudah dirawat untuk kebutuhan bisnis maupun SaaS.
+                    </p>
+                    <a href="#experience" class="btn btn-outline-red btn-pill btn-sm">
+                        Explore Experience <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="skills-cards-row">
+                    <article class="skill-card reveal" style="--rd: 0ms;">
+                        <div class="skill-icon-box laravel">
+                            <i class="fa-brands fa-laravel"></i>
+                        </div>
+                        <h3>Laravel 12</h3>
+                        <p>Backend &amp; RBAC</p>
+                        <div class="skill-meter">
+                            <div class="skill-track"><span class="skill-fill" data-level="95"></span></div>
+                            <span class="skill-pct">95%</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal" style="--rd: 80ms;">
+                        <div class="skill-icon-box react">
+                            <i class="fa-brands fa-react"></i>
+                        </div>
+                        <h3>React 19 &amp; TS</h3>
+                        <p>Frontend &amp; SPA</p>
+                        <div class="skill-meter">
+                            <div class="skill-track"><span class="skill-fill" data-level="90"></span></div>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal" style="--rd: 160ms;">
+                        <div class="skill-icon-box db">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h3>PostgreSQL &amp; MySQL</h3>
+                        <p>Schema &amp; Supabase RLS</p>
+                        <div class="skill-meter">
+                            <div class="skill-track"><span class="skill-fill" data-level="92"></span></div>
+                            <span class="skill-pct">92%</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal" style="--rd: 240ms;">
+                        <div class="skill-icon-box test">
+                            <i class="fa-solid fa-vial-circle-check"></i>
+                        </div>
+                        <h3>Tailwind &amp; Testing</h3>
+                        <p>Vite &amp; Vitest QA</p>
+                        <div class="skill-meter">
+                            <div class="skill-track"><span class="skill-fill" data-level="88"></span></div>
+                            <span class="skill-pct">88%</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             3. ABOUT ME SECTION (Matching Reference)
+             ============================================================ -->
+        <section class="section about-section" id="about">
+            <div class="container about-grid">
+                <!-- Left Organic Portrait + Stat Card -->
+                <div class="about-visual reveal">
+                    <div class="about-script-note" aria-hidden="true">
+                        <span>Clean<br>Builder</span>
+                        <svg viewBox="0 0 60 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 4C18 16 32 22 50 24M50 24L41 17M50 24L42 31" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+
+                    <div class="about-shape-red" aria-hidden="true"></div>
+                    <div class="about-photo-frame">
+                        <img
+                            src="assets/images/profile.jpeg"
+                            alt="Faqih Afivan Birayudha"
+                            class="about-photo"
+                            width="420"
+                            height="440"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
+
+                    <div class="about-float-stat">
+                        <span class="about-float-icon"><i class="fa-solid fa-briefcase"></i></span>
+                        <div>
+                            <strong>8 Apps</strong>
+                            <span>Production &amp; Ready</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Bio + 3 Stats -->
+                <div class="about-content reveal">
+                    <div class="about-deco-dots" aria-hidden="true"></div>
+                    <span class="eyebrow">ABOUT ME</span>
+                    <h2 class="section-heading">I&rsquo;m Faqih Afivan Birayudha</h2>
+                    <p class="about-subtitle">Full-Stack Web Engineer &middot; S.Kom</p>
+
+                    <p class="about-text">
+                        Lulusan S1 Teknik Informatika <strong>Universitas Tadulako (IPK 3.66)</strong> yang fokus membangun sistem operasional, SaaS, dan aplikasi web modern menggunakan <strong>Laravel 11/12</strong>, <strong>React 19</strong>, <strong>TypeScript</strong>, dan <strong>PostgreSQL / Supabase RLS</strong>.
+                    </p>
+                    <p class="about-text">
+                        Pengalaman nyata mengembangkan sistem internal aktif <strong>SiBeKa</strong> di SMKN 3 Palu, alumnus <strong>MSIB Batch 2 (GoTo Impact Foundation)</strong> jalur Capstone Project, tersertifikasi Bahasa Inggris Software Engineering (<strong>Skor 86/100</strong>), dan disiplin dalam alur kerja remote berbasis <strong>Antigravity</strong> serta Git PR review.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-box">
+                            <strong>8</strong>
+                            <span>Projects Shipped</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong>-40%</strong>
+                            <span>Manual Ops Cut</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong>3.66</strong>
+                            <span>Informatics GPA</span>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary btn-pill">
+                        Let&rsquo;s Work Together <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             4. MY PORTFOLIO — 8 Projects (Exact Link Rules)
+             ============================================================ -->
+        <section class="section portfolio-section" id="portfolio">
+            <div class="container">
+                <div class="portfolio-header reveal">
+                    <div>
+                        <span class="eyebrow">MY PORTFOLIO</span>
+                        <h2 class="section-heading">Featured Projects</h2>
+                        <p class="section-copy">
+                            Koleksi 8 proyek nyata — 3 live di Vercel, 1 open source di GitHub, dan 4 sistem internal aktif.
+                        </p>
+                    </div>
+
+                    <div class="project-filters" role="tablist" aria-label="Filter kategori proyek">
+                        <button type="button" class="filter-btn active" data-filter="all">Semua (8)</button>
+                        <button type="button" class="filter-btn" data-filter="live">Live Vercel (3)</button>
+                        <button type="button" class="filter-btn" data-filter="internal">Internal (4)</button>
+                        <button type="button" class="filter-btn" data-filter="opensource">GitHub (1)</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- 1. Pockito — LIVE VERCEL -->
+                    <article class="project-card reveal" data-category="live frontend">
+                        <div class="project-thumb open-modal-btn" data-project="pockito" role="button" tabindex="0" aria-label="Lihat detail Pockito">
+                            <img src="assets/screenshots/pockito/desktop-02-dashboard.webp" alt="Pockito Smart Budgeting Dashboard" loading="lazy" decoding="async">
+                            <span class="status-badge live"><i class="fa-solid fa-globe"></i> Live Vercel</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta-row">
+                                <h3>Pockito</h3>
+                                <button type="button" class="arrow-btn open-modal-btn" data-project="pockito" aria-label="Buka galeri Pockito">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="project-sub">Smart Budgeting &amp; 50/30/20 Tracker</p>
+                            <div class="project-footer">
+                                <span class="project-stack-short">React 19 &middot; TS &middot; Supabase</span>
+                                <a href="https://pockito.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link live">
+                                    Kunjungi <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Asal Foto — LIVE VERCEL -->
+                    <article class="project-card reveal" data-category="live frontend">
+                        <div class="project-thumb open-modal-btn" data-project="asalFoto" role="button" tabindex="0" aria-label="Lihat detail Asal Foto">
+                            <img src="assets/screenshots/asal-foto/desktop-01-hero.webp" alt="Asal Foto Disposable Event Camera" loading="lazy" decoding="async">
+                            <span class="status-badge live"><i class="fa-solid fa-globe"></i> Live Vercel</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta-row">
+                                <h3>Asal Foto</h3>
+                                <button type="button" class="arrow-btn open-modal-btn" data-project="asalFoto" aria-label="Buka galeri Asal Foto">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="project-sub">Analog Event Camera &amp; Live Wall</p>
+                            <div class="project-footer">
+                                <span class="project-stack-short">React 18 &middot; Canvas &middot; 1D-LUT</span>
+                                <a href="https://asal-foto.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link live">
+                                    Kunjungi <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Pixbooth — LIVE VERCEL -->
+                    <article class="project-card reveal" data-category="live frontend">
+                        <div class="project-thumb open-modal-btn" data-project="pixbooth" role="button" tabindex="0" aria-label="Lihat detail Pixbooth">
+                            <img src="assets/screenshots/pixbooth/desktop-01-hero.webp" alt="Pixbooth Web Photobooth Studio" loading="lazy" decoding="async">
+                            <span class="status-badge live"><i class="fa-solid fa-globe"></i> Live Vercel</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta-row">
+                                <h3>Pixbooth</h3>
+                                <button type="button" class="arrow-btn open-modal-btn" data-project="pixbooth" aria-label="Buka galeri Pixbooth">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="project-sub">Interactive 4-Strip Web Photobooth</p>
+                            <div class="project-footer">
+                                <span class="project-stack-short">React 19 &middot; Vite &middot; Tailwind v4</span>
+                                <a href="https://pixboot.vercel.app" target="_blank" rel="noopener noreferrer" class="project-link live">
+                                    Kunjungi <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Metro POS — GITHUB -->
+                    <article class="project-card reveal" data-category="opensource laravel">
+                        <div class="project-thumb open-modal-btn" data-project="metroPos" role="button" tabindex="0" aria-label="Lihat detail Metro POS">
+                            <img src="assets/screenshots/metropos/desktop-01-hero.webp" alt="Metro POS Cashier System" loading="lazy" decoding="async">
+                            <span class="status-badge github"><i class="fa-brands fa-github"></i> GitHub</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta-row">
+                                <h3>Metro POS</h3>
+                                <button type="button" class="arrow-btn open-modal-btn" data-project="metroPos" aria-label="Buka galeri Metro POS">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="project-sub">Point of Sale &amp; QR Self-Order</p>
+                            <div class="project-footer">
+                                <span class="project-stack-short">Laravel &middot; SQLite &middot; ESC/POS</span>
+                                <a href="https://github.com/faqihafivan" target="_blank" rel="noopener noreferrer" class="project-link github">
+                                    GitHub <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. SIMBA — INTERNAL -->
+                    <article class="project-card reveal" data-category="internal laravel">
+                        <div class="project-thumb open-modal-btn" data-project="simba" role="button" tabindex="0" aria-label="Lihat detail SIMBA">
+                            <img src="assets/screenshots/simba/desktop-01-hero.webp" alt="SIMBA Student Talent Platform" loading="lazy" decoding="async">
+                            <span class="status-badge internal"><i class="fa-solid fa-lock"></i> Internal</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta-row">
+                                <h3>SIMBA</h3>
+                                <button type="button" class="arrow-btn open-modal-btn" data-project="simba" aria-label="Buka galeri SIMBA">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="project-sub">Minat Bakat &amp; Verifikasi QR Code</p>
+                            <div class="project-footer">
+                                <span class="project-stack-short">Laravel 12 &middot; React 19 &middot; Inertia</span>
+                                <span class="project-link internal-label"><i class="fa-solid fa-lock"></i> Internal</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. SiBeKa — INTERNAL -->
+                    <article class="project-card reveal" data-category="internal laravel">
+                        <div class="project-thumb open-modal-btn" data-project="sibeka" role="button" tabindex="0" aria-label="Lihat detail SiBeKa">
+                            <img src="assets/screenshots/sibeka/desktop-03-dashboard.webp" alt="SiBeKa SMKN 3 Palu Dashboard" loading="lazy" decoding="async">
+                            <span class="status-badge internal"><i class="fa-solid fa-lock"></i> Internal</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta-row">
+                                <h3>SiBeKa</h3>
+                                <button type="button" class="arrow-btn open-modal-btn" data-project="sibeka" aria-label="Buka galeri SiBeKa">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="project-sub">Sistem Bimbingan Konseling (-40%)</p>
+                            <div class="project-footer">
+                                <span class="project-stack-short">Laravel 11 &middot; MySQL &middot; RBAC</span>
+                                <span class="project-link internal-label"><i class="fa-solid fa-lock"></i> Internal</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 7. ASETRA — INTERNAL -->
+                    <article class="project-card reveal" data-category="internal laravel">
+                        <div class="project-thumb open-modal-btn" data-project="asetra" role="button" tabindex="0" aria-label="Lihat detail ASETRA">
+                            <img src="assets/screenshots/asetra/desktop-02-dashboard.webp" alt="ASETRA Asset Management Dashboard" loading="lazy" decoding="async">
+                            <span class="status-badge internal"><i class="fa-solid fa-lock"></i> Internal</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta-row">
+                                <h3>ASETRA</h3>
+                                <button type="button" class="arrow-btn open-modal-btn" data-project="asetra" aria-label="Buka galeri ASETRA">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="project-sub">Inventaris, Mutasi &amp; Label KIR F4</p>
+                            <div class="project-footer">
+                                <span class="project-stack-short">Laravel &middot; MySQL &middot; DomPDF</span>
+                                <span class="project-link internal-label"><i class="fa-solid fa-lock"></i> Internal</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 8. Archpoint — INTERNAL -->
+                    <article class="project-card reveal" data-category="internal laravel">
+                        <div class="project-thumb open-modal-btn" data-project="archpoint" role="button" tabindex="0" aria-label="Lihat detail Archpoint">
+                            <img src="assets/screenshots/archpoint/desktop-02-dashboard.webp" alt="Archpoint Archery Club Dashboard" loading="lazy" decoding="async">
+                            <span class="status-badge internal"><i class="fa-solid fa-lock"></i> Internal</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta-row">
+                                <h3>Archpoint</h3>
+                                <button type="button" class="arrow-btn open-modal-btn" data-project="archpoint" aria-label="Buka galeri Archpoint">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                            <p class="project-sub">Manajemen Klub Panahan &amp; Skor</p>
+                            <div class="project-footer">
+                                <span class="project-stack-short">Laravel &middot; MySQL &middot; Chart.js</span>
+                                <span class="project-link internal-label"><i class="fa-solid fa-lock"></i> Internal</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             5. EXPERIENCE & EDUCATION
+             ============================================================ -->
+        <section class="section experience-section" id="experience">
+            <div class="container">
+                <div class="section-center-head reveal">
+                    <span class="eyebrow">EXPERIENCE &amp; EDUCATION</span>
+                    <h2 class="section-heading">Rekam Jejak &amp; Kredensial</h2>
+                    <p class="section-copy">Pengalaman produksi nyata, program nasional terverifikasi, dan latar akademik Teknik Informatika.</p>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item reveal">
+                        <div class="timeline-date-col">
+                            <span class="timeline-date">2024 &ndash; Sekarang</span>
+                            <span class="timeline-pill red">Active Production</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Lead Full-Stack Web Engineer (Kontrak)</h3>
+                            <p class="timeline-org">SMKN 3 Palu &middot; Palu, Indonesia</p>
+                            <p class="timeline-desc">
+                                Merancang dan mendeploy <strong>SiBeKa</strong> (Laravel 11, Bootstrap 5, MySQL) yang dipakai harian oleh 4 peran pengguna, memangkas waktu rekapitulasi administrasi manual hingga <strong>-40%</strong> lewat otomatisasi DomPDF, Excel, dan Google Apps Script.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <div class="timeline-date-col">
+                            <span class="timeline-date">Feb &ndash; Jul 2022</span>
+                            <span class="timeline-pill dark">MSIB Batch 2</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>Frontend Engineering Intern (Capstone Track)</h3>
+                            <p class="timeline-org">GenerasiGIGIH 2.0 &middot; GoTo Impact Foundation x YABB</p>
+                            <p class="timeline-desc">
+                                Terpilih ke jalur kompetitif Capstone Project membangun antarmuka modern React.js dengan sprint Agile remote dan Git PR review. Sertifikat: <code>YABBGG/2022/05/220</code>.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <div class="timeline-date-col">
+                            <span class="timeline-date">Mar &ndash; Jul 2022</span>
+                            <span class="timeline-pill soft">115 Jam</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>English for Business &amp; Software Engineering</h3>
+                            <p class="timeline-org">Cakap &amp; Yayasan Anak Bangsa Bisa</p>
+                            <p class="timeline-desc">
+                                Pelatihan komunikasi teknis Bahasa Inggris profesional dengan <strong>Skor Ujian Akhir 86/100</strong>.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <div class="timeline-date-col">
+                            <span class="timeline-date">2019 &ndash; 2026</span>
+                            <span class="timeline-pill red">IPK 3.66 / 4.00</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h3>S1 Teknik Informatika (S.Kom)</h3>
+                            <p class="timeline-org">Universitas Tadulako &middot; Predikat Sangat Memuaskan</p>
+                            <p class="timeline-desc">
+                                Skripsi: <em>&ldquo;Deteksi dan Monitoring Serangan DDoS pada Jaringan SDN Berbasis Machine Learning.&rdquo;</em> Alumni Pertukaran Mahasiswa Merdeka (PMM Batch 2, UPGRIS 2022–2023).
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             6. DARK EDITORIAL CTA BANNER (Matching Reference)
+             ============================================================ -->
+        <section class="section cta-section" id="contact">
+            <div class="container">
+                <div class="cta-banner reveal">
+                    <div class="cta-blob-left" aria-hidden="true"></div>
+                    <div class="cta-blob-right" aria-hidden="true"></div>
+
+                    <div class="cta-banner-content">
+                        <span class="eyebrow light">LET&rsquo;S TALK</span>
+                        <h2>Got a Project in Mind?</h2>
+                        <p>
+                            Terbuka untuk peluang <strong>Full-time Remote / WFH (UTC+8)</strong>, kontrak, dan kolaborasi pengembangan aplikasi web Laravel &amp; React.
+                        </p>
+                    </div>
+
+                    <div class="cta-banner-actions">
+                        <a href="https://wa.me/6282223334209?text=Halo%20Faqih,%20saya%20tertarik%20dengan%20portofolio%20Anda" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-pill">
+                            Contact Me <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Direct Contact Strip & Quick Form -->
+                <div class="contact-lower reveal">
+                    <div class="contact-links-grid">
+                        <div class="contact-tile">
+                            <span class="tile-icon"><i class="fa-regular fa-envelope"></i></span>
+                            <div>
+                                <small>Email</small>
+                                <strong>Faqihunw@gmail.com</strong>
+                            </div>
+                            <button type="button" class="tile-act copy-btn" data-copy="Faqihunw@gmail.com" aria-label="Salin email" title="Salin Email">
+                                <i class="fa-regular fa-copy"></i>
+                            </button>
+                        </div>
+
+                        <div class="contact-tile">
+                            <span class="tile-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                            <div>
+                                <small>WhatsApp</small>
+                                <strong>+62 822-2333-4209</strong>
+                            </div>
+                            <a href="https://wa.me/6282223334209" target="_blank" rel="noopener noreferrer" class="tile-act" aria-label="Buka WhatsApp">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-tile">
+                            <span class="tile-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+                            <div>
+                                <small>LinkedIn</small>
+                                <strong>linkedin.com/in/faqihafivan</strong>
+                            </div>
+                            <a href="https://linkedin.com/in/faqihafivan" target="_blank" rel="noopener noreferrer" class="tile-act" aria-label="Buka LinkedIn">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+
+                        <div class="contact-tile">
+                            <span class="tile-icon"><i class="fa-solid fa-file-pdf"></i></span>
+                            <div>
+                                <small>Master Resume</small>
+                                <strong>Versi EN &amp; ID (PDF)</strong>
+                            </div>
+                            <div class="tile-cv-links">
+                                <a href="CV_Final/Master_Resume_Faqih_Afivan_EN.pdf" target="_blank" rel="noopener noreferrer" class="mini-cv-btn">EN</a>
+                                <a href="CV_Final/Master_Resume_Faqih_Afivan_ID.pdf" target="_blank" rel="noopener noreferrer" class="mini-cv-btn">ID</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="direct-contact-form" class="quick-form" novalidate>
+                        <h3>Kirim Pesan Cepat</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Nama / Perusahaan</label>
+                                <input type="text" id="form-name" placeholder="Contoh: Andi — PT Teknologi Nusantara" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Perihal</label>
+                                <input type="text" id="form-subject" placeholder="Tawaran Remote / Proyek Web" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Pesan</label>
+                            <textarea id="form-message" rows="3" placeholder="Ceritakan singkat kebutuhan tim atau proyek Anda..." required></textarea>
+                        </div>
+                        <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-primary btn-pill" id="send-whatsapp-btn">
+                                <i class="fa-brands fa-whatsapp"></i> Kirim via WhatsApp
+                            </button>
+                            <button type="button" class="btn btn-outline-dark btn-pill" id="send-email-btn">
+                                <i class="fa-regular fa-envelope"></i> Kirim via Email
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <a href="#home" class="brand">
+                    <span class="brand-mark" aria-hidden="true">FA</span>
+                    <span class="brand-text">
+                        <strong>Faqih Afivan Birayudha</strong>
+                        <small>Full-Stack Engineer</small>
+                    </span>
+                </a>
+
+                <nav class="footer-nav" aria-label="Tautan footer">
+                    <a href="#home">Home</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#about">About</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+                <div class="footer-socials">
+                    <a href="https://linkedin.com/in/faqihafivan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/faqihafivan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://wa.me/6282223334209" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:Faqihunw@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Faqih Afivan Birayudha. All rights reserved.</p>
+                <p>Built with <span class="accent-red">&hearts;</span> in Palu, Indonesia &middot; UTC+8</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke atas">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast -->
+    <div class="toast-container" id="toast-container" role="status" aria-live="polite">
+        <div class="toast-message">
+            <i class="fa-solid fa-check-circle"></i>
+            <span id="toast-text">Teks berhasil disalin.</span>
+        </div>
+    </div>
+
+    <!-- Project Detail Modal -->
+    <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-label="Detail proyek">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="modal-close-btn" aria-label="Tutup detail proyek">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-body" id="modal-body-content"></div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox-overlay" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Pratinjau layar penuh">
+        <div class="lightbox-container">
+            <button type="button" class="lightbox-close" id="lightbox-close-btn" aria-label="Tutup tampilan gambar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <button type="button" class="lightbox-nav-btn prev" id="lightbox-prev-btn" aria-label="Foto sebelumnya">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button type="button" class="lightbox-nav-btn next" id="lightbox-next-btn" aria-label="Foto selanjutnya">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            <div class="lightbox-image-wrapper">
+                <img src="" alt="Screenshot Full View" id="lightbox-img" class="lightbox-img">
+            </div>
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
